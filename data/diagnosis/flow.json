@@ -1,0 +1,16 @@
+[
+  "t-energy-L", "t-energy-F", "t-energy-R", "t-energy-S",
+  "t-initiative-L", "t-initiative-F", "t-initiative-R", "t-initiative-S",
+  "t-resilience-L", "t-resilience-F", "t-resilience-R", "t-resilience-S",
+  "t-scope-L", "t-scope-F", "t-scope-R", "t-scope-S",
+  "t-expression-L", "t-expression-F", "t-expression-R", "t-expression-S",
+  "t-position-L", "t-position-F", "t-position-R", "t-position-S",
+  "t-speed-L", "t-speed-F", "t-speed-R", "t-speed-S",
+  "a-energy-L", "a-energy-F", "a-energy-R", "a-energy-S",
+  "a-initiative-L", "a-initiative-F", "a-initiative-R", "a-initiative-S",
+  "a-resilience-L", "a-resilience-F", "a-resilience-R", "a-resilience-S",
+  "a-scope-L", "a-scope-F", "a-scope-R", "a-scope-S",
+  "a-expression-L", "a-expression-F", "a-expression-R", "a-expression-S",
+  "a-position-L", "a-position-F", "a-position-R", "a-position-S",
+  "a-speed-L", "a-speed-F", "a-speed-R", "a-speed-S"
+]

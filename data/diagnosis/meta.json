@@ -1,0 +1,10 @@
+{
+  "id": "inyo-diagnosis",
+  "title": "社会的振る舞い 陰陽診断",
+  "description": "あなたの社会的な振る舞いにおける陰陽傾向を、気質と社会適応の2層で診断します。",
+  "version": "1.0.0",
+  "introDetail": "この診断では、7つの軸について気質（生まれ持った傾向）と社会適応（身につけた傾向）の両方をお伺いします。",
+  "estimatedTime": "約5分",
+  "questionCount": "56問",
+  "resultEmptyMessage": "診断結果がありません。先に診断を完了してください。"
+}

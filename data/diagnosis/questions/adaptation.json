@@ -1,0 +1,303 @@
+[
+  {
+    "id": "a-energy-L",
+    "type": "L",
+    "axisId": "energy",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、人と会ったあとに「少し休みたい」と感じることが多かった。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "a-energy-F",
+    "type": "F",
+    "axisId": "energy",
+    "layerId": "adaptation",
+    "prompt": "最近のあなたの状態に近いものを選んでください。",
+    "options": [
+      { "label": "最近は、人と関わる予定が続いても動けている", "score": 100 },
+      { "label": "最近は、人と関わる予定が続くと休みたくなりやすい", "score": 0 }
+    ]
+  },
+  {
+    "id": "a-energy-R",
+    "type": "R",
+    "axisId": "energy",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、人と会ったあとにそのまま別の人と会いたくなることが多かった。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "a-energy-S",
+    "type": "S",
+    "axisId": "energy",
+    "layerId": "adaptation",
+    "prompt": "この1週間で、対人予定が3日連続で入っています。今のあなたに最も近い感覚はどれですか？",
+    "scenario": "仕事やプライベートで、3日間連続して誰かと会うスケジュールが組まれている状況",
+    "options": [
+      { "label": "むしろ勢いが出る", "score": 100 },
+      { "label": "多少疲れるが問題ない", "score": 70 },
+      { "label": "間に1人の時間が欲しい", "score": 40 },
+      { "label": "かなり消耗しそうだと感じる", "score": 10 }
+    ]
+  },
+  {
+    "id": "a-initiative-L",
+    "type": "L",
+    "axisId": "initiative",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、自分から雑談を始めることが多かった。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "a-initiative-F",
+    "type": "F",
+    "axisId": "initiative",
+    "layerId": "adaptation",
+    "prompt": "最近の会話におけるあなたの振る舞いはどちらに近いですか？",
+    "options": [
+      { "label": "最近は、自分から話題を出すことが多い", "score": 100 },
+      { "label": "最近は、相手が出した話題に反応することが多い", "score": 0 }
+    ]
+  },
+  {
+    "id": "a-initiative-R",
+    "type": "R",
+    "axisId": "initiative",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、会話が止まったときは誰かが動くのを待つことが多かった。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "a-initiative-S",
+    "type": "S",
+    "axisId": "initiative",
+    "layerId": "adaptation",
+    "prompt": "グループで少し沈黙ができました。最近のあなたならどう行動しますか？",
+    "scenario": "数人のグループで話している際、話題が途切れて気まずい沈黙が流れた場面",
+    "options": [
+      { "label": "自分から別の話題を出す", "score": 100 },
+      { "label": "誰かに軽く振る", "score": 70 },
+      { "label": "誰かが動くまで待つ", "score": 30 },
+      { "label": "沈黙のままでも特に動かない", "score": 10 }
+    ]
+  },
+  {
+    "id": "a-resilience-L",
+    "type": "L",
+    "axisId": "resilience",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、人の反応を気にして発言をやめたことが多かった。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "a-resilience-F",
+    "type": "F",
+    "axisId": "resilience",
+    "layerId": "adaptation",
+    "prompt": "最近のあなたは、周囲の評価に対してどのような状態ですか？",
+    "options": [
+      { "label": "最近は、多少反応が気になっても発言できている", "score": 100 },
+      { "label": "最近は、反応が気になると発言を控えやすい", "score": 0 }
+    ]
+  },
+  {
+    "id": "a-resilience-R",
+    "type": "R",
+    "axisId": "resilience",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、軽い失敗や言い間違いのあとでも普段通り話せた。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "a-resilience-S",
+    "type": "S",
+    "axisId": "resilience",
+    "layerId": "adaptation",
+    "prompt": "複数人の前で意見を求められました。最近の自分に近い反応はどれですか？",
+    "scenario": "会議や集まりで急に「あなたはどう思う？」と意見を求められた場面",
+    "options": [
+      { "label": "あまり気にせず答える", "score": 100 },
+      { "label": "少し気にするが答える", "score": 70 },
+      { "label": "短く無難に答える", "score": 40 },
+      { "label": "できれば答えたくないと感じる", "score": 10 }
+    ]
+  },
+  {
+    "id": "a-scope-L",
+    "type": "L",
+    "axisId": "scope",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、自分とあまり共通点のない相手とも会話した。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "a-scope-F",
+    "type": "F",
+    "axisId": "scope",
+    "layerId": "adaptation",
+    "prompt": "最近の対人関係の広がりについて、どちらが近いですか？",
+    "options": [
+      { "label": "最近は、相手のタイプが違ってもそれなりに話せている", "score": 100 },
+      { "label": "最近は、話しやすい相手がかなり限られている", "score": 0 }
+    ]
+  },
+  {
+    "id": "a-scope-R",
+    "type": "R",
+    "axisId": "scope",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、相手によって話しやすさが大きく変わった。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "a-scope-S",
+    "type": "S",
+    "axisId": "scope",
+    "layerId": "adaptation",
+    "prompt": "初対面の人が多い場に入るとします。最近の自分に近い感覚はどれですか？",
+    "scenario": "交流会や新しいプロジェクトの顔合わせなど、知らない人ばかりの会場に足を踏み入れる時",
+    "options": [
+      { "label": "誰とでもそれなりに話せそうだ", "score": 100 },
+      { "label": "話しやすそうな人を選べばいける", "score": 70 },
+      { "label": "限られた相手とだけ話しそうだ", "score": 40 },
+      { "label": "かなり話しにくそうだ", "score": 10 }
+    ]
+  },
+  {
+    "id": "a-expression-L",
+    "type": "L",
+    "axisId": "expression",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、会話中に表情やリアクションが大きいことが多かった。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "a-expression-F",
+    "type": "F",
+    "axisId": "expression",
+    "layerId": "adaptation",
+    "prompt": "最近のあなたの表現スタイルはどちらに近いですか？",
+    "options": [
+      { "label": "最近は、会話中の反応が周囲に伝わりやすい", "score": 100 },
+      { "label": "最近は、反応が小さめでも落ち着いて話している", "score": 0 }
+    ]
+  },
+  {
+    "id": "a-expression-R",
+    "type": "R",
+    "axisId": "expression",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、会話中に感情が動いても外にはあまり出なかった。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "a-expression-S",
+    "type": "S",
+    "axisId": "expression",
+    "layerId": "adaptation",
+    "prompt": "複数人で話していて、面白い話題が出ました。最近の自分に近い反応はどれですか？",
+    "scenario": "談笑中に誰かがとても面白いジョークやエピソードを話した場面",
+    "options": [
+      { "label": "笑ったり声が出たりしやすい", "score": 100 },
+      { "label": "軽く反応する", "score": 70 },
+      { "label": "内心では反応しているが外には出にくい", "score": 30 },
+      { "label": "表情も声もほぼ変わらない", "score": 10 }
+    ]
+  },
+  {
+    "id": "a-position-L",
+    "type": "L",
+    "axisId": "position",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、複数人の場では前に出る側になることが多かった。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "a-position-F",
+    "type": "F",
+    "axisId": "position",
+    "layerId": "adaptation",
+    "prompt": "最近の集団内でのあなたの役割はどちらが多いですか？",
+    "options": [
+      { "label": "最近は、まとめ役や前に出る役を担うことが多い", "score": 100 },
+      { "label": "最近は、聞き役や支える役に回ることが多い", "score": 0 }
+    ]
+  },
+  {
+    "id": "a-position-R",
+    "type": "R",
+    "axisId": "position",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、集団ではなるべく存在感を出さないようにしていた。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "a-position-S",
+    "type": "S",
+    "axisId": "position",
+    "layerId": "adaptation",
+    "prompt": "4人以上の場で役割が自然に分かれていきます。最近のあなたならどの位置にいますか？",
+    "scenario": "特に役割が決まっていない集まりで、自然と「回す人」「聞く人」などの役割が生じている状況",
+    "options": [
+      { "label": "自然と中心寄りになる", "score": 100 },
+      { "label": "ときどき前に出る", "score": 70 },
+      { "label": "支える側に回る", "score": 40 },
+      { "label": "できるだけ後ろに下がる", "score": 10 }
+    ]
+  },
+  {
+    "id": "a-speed-L",
+    "type": "L",
+    "axisId": "speed",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、会話中に返答に詰まることが少なかった。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "a-speed-F",
+    "type": "F",
+    "axisId": "speed",
+    "layerId": "adaptation",
+    "prompt": "最近のあなたの反応速度について、どちらが近いですか？",
+    "options": [
+      { "label": "最近は、会話の流れにその場で反応できている", "score": 100 },
+      { "label": "最近は、少し考えてからでないと反応しにくい", "score": 0 }
+    ]
+  },
+  {
+    "id": "a-speed-R",
+    "type": "R",
+    "axisId": "speed",
+    "layerId": "adaptation",
+    "prompt": "直近2週間、複数人の会話で流れについていくのが大変だった。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "a-speed-S",
+    "type": "S",
+    "axisId": "speed",
+    "layerId": "adaptation",
+    "prompt": "複数人の雑談が速いテンポで進んでいます。最近のあなたはどう感じますか？",
+    "scenario": "展開が速く、次々に話題が飛んでいくような賑やかな雑談の場",
+    "options": [
+      { "label": "無理なく入っていける", "score": 100 },
+      { "label": "聞きつつ必要なところで入れる", "score": 70 },
+      { "label": "入るタイミングを逃しやすい", "score": 40 },
+      { "label": "追うだけで精一杯になりやすい", "score": 10 }
+    ]
+  }
+]

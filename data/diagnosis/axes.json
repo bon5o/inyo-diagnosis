@@ -1,0 +1,9 @@
+[
+  { "id": "energy", "label": "エネルギー" },
+  { "id": "initiative", "label": "主動性" },
+  { "id": "resilience", "label": "回復力" },
+  { "id": "scope", "label": "範囲" },
+  { "id": "expression", "label": "表現" },
+  { "id": "position", "label": "ポジション" },
+  { "id": "speed", "label": "スピード" }
+]

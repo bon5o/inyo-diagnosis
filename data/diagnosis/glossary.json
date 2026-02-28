@@ -1,0 +1,4 @@
+[
+  { "id": "temperament", "label": "気質", "description": "生まれ持った傾向や、普段の natural な振る舞いの傾向です。" },
+  { "id": "adaptation", "label": "社会適応", "description": "環境や経験の中で身につけた、社会的な振る舞いの傾向です。" }
+]

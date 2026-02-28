@@ -1,0 +1,303 @@
+[
+  {
+    "id": "t-energy-L",
+    "type": "L",
+    "axisId": "energy",
+    "layerId": "temperament",
+    "prompt": "人と長く過ごしたあと、1人で過ごす時間が自然に欲しくなる。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "t-energy-F",
+    "type": "F",
+    "axisId": "energy",
+    "layerId": "temperament",
+    "prompt": "自分にとってより自然な感覚はどちらですか？",
+    "options": [
+      { "label": "にぎやかな時間を過ごすと気分が上がりやすい", "score": 100 },
+      { "label": "落ち着いた時間を1人で過ごすと気分が整いやすい", "score": 0 }
+    ]
+  },
+  {
+    "id": "t-energy-R",
+    "type": "R",
+    "axisId": "energy",
+    "layerId": "temperament",
+    "prompt": "予定のない日は、誰かと会う予定を入れたくなることが多い。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "t-energy-S",
+    "type": "S",
+    "axisId": "energy",
+    "layerId": "temperament",
+    "prompt": "最も自然な行動はどれですか？",
+    "scenario": "休日が1日空いていて、体力も十分にある状況です。",
+    "options": [
+      { "label": "誰かと会う予定を入れる", "score": 100 },
+      { "label": "半日だけ誰かと会う", "score": 70 },
+      { "label": "1人で過ごす", "score": 30 },
+      { "label": "できるだけ静かな環境で過ごす", "score": 10 }
+    ]
+  },
+  {
+    "id": "t-initiative-L",
+    "type": "L",
+    "axisId": "initiative",
+    "layerId": "temperament",
+    "prompt": "初対面でも、自分から最初の一言を出す方が自然だ。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "t-initiative-F",
+    "type": "F",
+    "axisId": "initiative",
+    "layerId": "temperament",
+    "prompt": "会話において、どちらのスタイルがやりやすいですか？",
+    "options": [
+      { "label": "会話は自分からきっかけを作る方がやりやすい", "score": 100 },
+      { "label": "相手が作った流れに乗る方がやりやすい", "score": 0 }
+    ]
+  },
+  {
+    "id": "t-initiative-R",
+    "type": "R",
+    "axisId": "initiative",
+    "layerId": "temperament",
+    "prompt": "会話が止まると、相手が何か言うまで待つことが多い。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "t-initiative-S",
+    "type": "S",
+    "axisId": "initiative",
+    "layerId": "temperament",
+    "prompt": "最も自然な振る舞いはどれですか？",
+    "scenario": "知り合いが少ない集まりで、近くの人とまだ話していない場面です。",
+    "options": [
+      { "label": "自分から話しかける", "score": 100 },
+      { "label": "相手が話しやすそうなら声をかける", "score": 70 },
+      { "label": "きっかけができるまで待つ", "score": 30 },
+      { "label": "なるべく話さずにその場をやり過ごす", "score": 10 }
+    ]
+  },
+  {
+    "id": "t-resilience-L",
+    "type": "L",
+    "axisId": "resilience",
+    "layerId": "temperament",
+    "prompt": "人前で少し目立っても、気持ちが大きく乱れにくい。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "t-resilience-F",
+    "type": "F",
+    "axisId": "resilience",
+    "layerId": "temperament",
+    "prompt": "他人の反応に対して、自分に近いのはどちらですか？",
+    "options": [
+      { "label": "多少変な反応をされても、わりと引きずらない", "score": 100 },
+      { "label": "人の反応は気になるが、その分ていねいに振る舞える", "score": 0 }
+    ]
+  },
+  {
+    "id": "t-resilience-R",
+    "type": "R",
+    "axisId": "resilience",
+    "layerId": "temperament",
+    "prompt": "ちょっとした言い間違いでも、あとで何度も思い返しやすい。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "t-resilience-S",
+    "type": "S",
+    "axisId": "resilience",
+    "layerId": "temperament",
+    "prompt": "最も自然な心の動きはどれですか？",
+    "scenario": "会話で少しすべったかもしれないと感じた場面です。",
+    "options": [
+      { "label": "そのまま気にせず話を続ける", "score": 100 },
+      { "label": "少し気になるが戻れる", "score": 70 },
+      { "label": "かなり気になって発言が減る", "score": 30 },
+      { "label": "その後ずっと引きずる", "score": 10 }
+    ]
+  },
+  {
+    "id": "t-scope-L",
+    "type": "L",
+    "axisId": "scope",
+    "layerId": "temperament",
+    "prompt": "年齢や雰囲気が違う相手とも、比較的関わり方を見つけやすい。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "t-scope-F",
+    "type": "F",
+    "axisId": "scope",
+    "layerId": "temperament",
+    "prompt": "人との接し方について、より近いのはどちらですか？",
+    "options": [
+      { "label": "相手のタイプが違っても接点を作りやすい", "score": 100 },
+      { "label": "合う相手とは深く話しやすい", "score": 0 }
+    ]
+  },
+  {
+    "id": "t-scope-R",
+    "type": "R",
+    "axisId": "scope",
+    "layerId": "temperament",
+    "prompt": "自分と似たタイプの人とでないと、自然に話しにくい。",
+    "labels": ["まったく当てはまらない", "あまり当てまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "t-scope-S",
+    "type": "S",
+    "axisId": "scope",
+    "layerId": "temperament",
+    "prompt": "最も自然な振る舞いはどれですか？",
+    "scenario": "自分と共通点が少なそうな人と2人きりになった場面です。",
+    "options": [
+      { "label": "自分から接点を探す", "score": 100 },
+      { "label": "相手の様子を見つつ話す", "score": 70 },
+      { "label": "必要最低限だけ話す", "score": 30 },
+      { "label": "なるべく会話を避ける", "score": 10 }
+    ]
+  },
+  {
+    "id": "t-expression-L",
+    "type": "L",
+    "axisId": "expression",
+    "layerId": "temperament",
+    "prompt": "うれしい・楽しいといった気持ちは、表情や声に出やすい。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "t-expression-F",
+    "type": "F",
+    "axisId": "expression",
+    "layerId": "temperament",
+    "prompt": "感情の表れ方について、どちらが近いですか？",
+    "options": [
+      { "label": "気持ちは自然に外へ出る方だ", "score": 100 },
+      { "label": "気持ちは内側で味わう方だ", "score": 0 }
+    ]
+  },
+  {
+    "id": "t-expression-R",
+    "type": "R",
+    "axisId": "expression",
+    "layerId": "temperament",
+    "prompt": "感情が動いても、表情や声にはあまり出ない。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "t-expression-S",
+    "type": "S",
+    "axisId": "expression",
+    "layerId": "temperament",
+    "prompt": "最も自然な反応はどれですか？",
+    "scenario": "友人からとても良い知らせを聞いた場面です。",
+    "options": [
+      { "label": "かなり大きく反応する", "score": 100 },
+      { "label": "ふつうに喜びを表す", "score": 70 },
+      { "label": "内心ではうれしいが反応は小さい", "score": 30 },
+      { "label": "あまり外には出さない", "score": 10 }
+    ]
+  },
+  {
+    "id": "t-position-L",
+    "type": "L",
+    "axisId": "position",
+    "layerId": "temperament",
+    "prompt": "集団では、中心に近い役割に魅力を感じやすい。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "t-position-F",
+    "type": "F",
+    "axisId": "position",
+    "layerId": "temperament",
+    "prompt": "集団内での役割について、どちらに魅力を感じますか？",
+    "options": [
+      { "label": "前に立つ役割の方がやりがいを感じやすい", "score": 100 },
+      { "label": "支える役割の方が落ち着いて力を出しやすい", "score": 0 }
+    ]
+  },
+  {
+    "id": "t-position-R",
+    "type": "R",
+    "axisId": "position",
+    "layerId": "temperament",
+    "prompt": "集団では、できるだけ目立たない位置にいたい。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "t-position-S",
+    "type": "S",
+    "axisId": "position",
+    "layerId": "temperament",
+    "prompt": "最も自然な選択はどれですか？",
+    "scenario": "グループで何らかの役割を決める場面です。",
+    "options": [
+      { "label": "目立つ役やまとめ役をやりたい", "score": 100 },
+      { "label": "状況次第で前にも出られる", "score": 70 },
+      { "label": "補助役が落ち着く", "score": 40 },
+      { "label": "できれば目立たない役がよい", "score": 10 }
+    ]
+  },
+  {
+    "id": "t-speed-L",
+    "type": "L",
+    "axisId": "speed",
+    "layerId": "temperament",
+    "prompt": "会話の流れに合わせて、比較的すぐ反応しやすい。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [0, 20, 40, 60, 80, 100]
+  },
+  {
+    "id": "t-speed-F",
+    "type": "F",
+    "axisId": "speed",
+    "layerId": "temperament",
+    "prompt": "会話のテンポについて、どちらが自然ですか？",
+    "options": [
+      { "label": "その場で反応しながら会話する方が自然だ", "score": 100 },
+      { "label": "少し考えてから反応する方が自然だ", "score": 0 }
+    ]
+  },
+  {
+    "id": "t-speed-R",
+    "type": "R",
+    "axisId": "speed",
+    "layerId": "temperament",
+    "prompt": "会話では、返答を考えているうちにタイミングを逃しやすい。",
+    "labels": ["まったく当てはまらない", "あまり当てはまらない", "やや当てはまらない", "やや当てはまる", "かなり当てはまる", "非常に当てはまる"],
+    "scores": [100, 80, 60, 40, 20, 0]
+  },
+  {
+    "id": "t-speed-S",
+    "type": "S",
+    "axisId": "speed",
+    "layerId": "temperament",
+    "prompt": "最も自然な感覚はどれですか？",
+    "scenario": "テンポの速い雑談が続いている場面です。",
+    "options": [
+      { "label": "その流れに自然についていける", "score": 100 },
+      { "label": "だいたいはついていける", "score": 70 },
+      { "label": "少し遅れがちになる", "score": 30 },
+      { "label": "流れに入るのがかなり難しい", "score": 10 }
+    ]
+  }
+]
