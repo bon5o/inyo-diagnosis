@@ -76,6 +76,87 @@ export type AxisScores = Record<string, number>;
 export interface DiagnosisResult {
   axisScores: AxisScores;
   axisScoresByLayer: Record<string, AxisScores>;
+  /** 計算上の陰キャ度（-100〜100、タイプ未マッチ時のフォールバック用） */
+  overallInyoScore?: number;
+  /** 判定された陰キャタイプ */
+  matchedIntrovertType?: MatchedIntrovertType;
+  /**
+   * 表示用陰キャ度。
+   * 優先: matchedIntrovertType.inyoScore (0〜100)
+   * フォールバック: overallInyoScore (-100〜100)
+   */
+  displayInyoScore?: number;
+}
+
+/** 範囲条件（min/max は両方とも任意） */
+export interface RangeCondition {
+  min?: number;
+  max?: number;
+}
+
+/** 軸IDをキーにした条件マップ */
+export interface AxisConditionMap {
+  energy?: RangeCondition;
+  initiative?: RangeCondition;
+  resilience?: RangeCondition;
+  scope?: RangeCondition;
+  expression?: RangeCondition;
+  position?: RangeCondition;
+  speed?: RangeCondition;
+}
+
+/** タイプ判定ルール */
+export interface IntrovertTypeRules {
+  required?: {
+    overallInyoScore?: RangeCondition;
+    temperament?: AxisConditionMap;
+    adaptation?: AxisConditionMap;
+    difference?: AxisConditionMap;
+  };
+  preferred?: {
+    temperament?: AxisConditionMap;
+    adaptation?: AxisConditionMap;
+    difference?: AxisConditionMap;
+  };
+  scoreWeights?: {
+    required?: number;
+    preferred?: number;
+  };
+}
+
+/** 陰キャタイプ定義（JSON由来） */
+export interface IntrovertTypeDefinition {
+  id: string;
+  name: string;
+  shortName?: string;
+  catchphrase?: string;
+  description?: string;
+  strengths?: string[];
+  cautions?: string[];
+  /** タイプに紐づく陰キャ度（0〜100、未定義時は計算値にフォールバック） */
+  inyoScore?: number;
+  priority?: number;
+  rules?: IntrovertTypeRules;
+}
+
+/** 判定結果として返す陰キャタイプ */
+export interface MatchedIntrovertType {
+  id: string;
+  name: string;
+  shortName?: string;
+  catchphrase?: string;
+  description?: string;
+  strengths?: string[];
+  cautions?: string[];
+  /** タイプに紐づく陰キャ度（0〜100、未定義時は計算値にフォールバック） */
+  inyoScore?: number;
+  matchedScore?: number;
+}
+
+/** introvert-types.json のルート構造 */
+export interface IntrovertTypesData {
+  meta?: { id?: string; version?: string; title?: string; description?: string };
+  types: IntrovertTypeDefinition[];
 }
 
 /** 軸結果テキスト */
@@ -84,6 +165,9 @@ export interface AxisResultEntry {
   low?: string;
   mid?: string;
   high?: string;
+  /** index 0〜9 = レベル1〜10 の文言 */
+  temperamentLevels?: string[];
+  adaptationLevels?: string[];
 }
 
 /** 差分結果テキスト */

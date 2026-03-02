@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "id": "introvert-types-v1",
+    "version": "1.0.0",
+    "title": "陰キャタイプ定義",
+    "description": "七軸二層と差分、および陰キャ度から陰キャタイプを判定する"
+  },
+  "types": [
+    {
+      "id": "quiet_observer",
+      "name": "静かな観察者型",
+      "shortName": "観察者型",
+      "catchphrase": "まず見て、理解してから動くタイプ",
+      "description": "場の流れや人の様子をよく観察し、慎重に関わる陰キャタイプです。自分から強く前に出るより、全体を見ながら静かに距離感を測る傾向があります。",
+      "strengths": [
+        "観察力が高い",
+        "場を乱しにくい",
+        "人との距離感を丁寧に取れる"
+      ],
+      "cautions": [
+        "受け身に見られやすい",
+        "会話に入るタイミングを逃しやすい"
+      ],
+      "inyoScore": 72,
+      "priority": 100,
+      "rules": {
+        "required": {
+          "overallInyoScore": { "min": 20, "max": 100 },
+          "temperament": {
+            "initiative": { "max": 45 },
+            "expression": { "max": 45 }
+          }
+        },
+        "preferred": {
+          "temperament": {
+            "energy": { "max": 45 },
+            "position": { "max": 45 },
+            "speed": { "min": 20, "max": 60 }
+          },
+          "adaptation": {
+            "initiative": { "max": 50 },
+            "expression": { "max": 50 },
+            "scope": { "min": 20, "max": 60 }
+          },
+          "difference": {
+            "initiative": { "min": -15, "max": 15 },
+            "expression": { "min": -15, "max": 15 }
+          }
+        },
+        "scoreWeights": {
+          "required": 3,
+          "preferred": 1
+        }
+      }
+    },
+    {
+      "id": "careful_adapter",
+      "name": "慎重な適応型",
+      "shortName": "適応型",
+      "catchphrase": "本来は控えめでも、場に合わせて頑張れるタイプ",
+      "description": "気質としてはやや陰寄りでも、現在の環境では必要に応じて人に合わせたり、対人場面で振る舞いを調整したりしやすい陰キャタイプです。無理なく自然体というより、状況に応じて適応している側面があります。",
+      "strengths": [
+        "場に応じて振る舞いを調整できる",
+        "必要な場面では対人行動を取れる",
+        "柔軟に適応しやすい"
+      ],
+      "cautions": [
+        "無意識に無理を重ねやすい",
+        "本来の気質より外向的に振る舞って疲れやすいことがある"
+      ],
+      "inyoScore": 55,
+      "priority": 90,
+      "rules": {
+        "required": {
+          "overallInyoScore": { "min": 10, "max": 100 },
+          "temperament": {
+            "energy": { "max": 50 },
+            "initiative": { "max": 50 },
+            "expression": { "max": 50 }
+          },
+          "difference": {
+            "initiative": { "min": 10, "max": 100 }
+          }
+        },
+        "preferred": {
+          "temperament": {
+            "position": { "max": 55 },
+            "scope": { "max": 60 }
+          },
+          "adaptation": {
+            "initiative": { "min": 50, "max": 100 },
+            "scope": { "min": 45, "max": 100 },
+            "expression": { "min": 40, "max": 100 },
+            "position": { "min": 40, "max": 100 }
+          },
+          "difference": {
+            "energy": { "min": 5, "max": 100 },
+            "expression": { "min": 5, "max": 100 },
+            "scope": { "min": 5, "max": 100 }
+          }
+        },
+        "scoreWeights": {
+          "required": 3,
+          "preferred": 1
+        }
+      }
+    },
+    {
+      "id": "quiet_observer",
+      "name": "あ",
+      "shortName": "観察者型",
+      "catchphrase": "bb",
+      "description": "aa",
+      "inyoScore": 72,
+      "strengths": [
+        "aaa"
+      ],
+      "cautions": [
+        "ccc"
+      ],
+      "priority": 100,
+      "rules": {
+        "required": {
+          "overallInyoScore": { "min": -100, "max": 100 },
+          "temperament": {
+            "initiative": { "max": 100 },
+            "expression": { "max": 100 }
+          }
+        },
+        "preferred": {
+          "temperament": {
+            "energy": { "max": 100 }
+          },
+          "adaptation": {
+            "initiative": { "max": 100 }
+          },
+          "difference": {
+            "initiative": { "min": -100, "max": 100 }
+          }
+        },
+        "scoreWeights": {
+          "required": 3,
+          "preferred": 1
+        }
+      }
+    }
+  ]
+}

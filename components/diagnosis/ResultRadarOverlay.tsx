@@ -1,5 +1,7 @@
 "use client";
 
+import { toRadarInyoScore } from "@/lib/diagnosis/overall-inyo";
+
 /** 気質: #CDCAE5 系 */
 const TEMPERAMENT_FILL = "rgba(205, 202, 229, 0.55)";
 const TEMPERAMENT_STROKE = "#9a96b8";
@@ -27,6 +29,10 @@ export function ResultRadarOverlay({
   const cy = size / 2;
   const r = (size / 2) * 0.85;
   const n = axisOrder.length;
+  /** ラベル用余白（左右上下） */
+  const padding = 56;
+  /** ラベルを軸先端より少し内側に（見切れ防止） */
+  const labelRadius = r + 8;
 
   const toPoint = (i: number, value: number) => {
     const angle = (Math.PI * 2 * i) / n - Math.PI / 2;
@@ -38,24 +44,30 @@ export function ResultRadarOverlay({
 
   const toLabel = (i: number) => {
     const angle = (Math.PI * 2 * i) / n - Math.PI / 2;
-    const lr = r + 18;
-    const x = cx + lr * Math.cos(angle);
-    const y = cy + lr * Math.sin(angle);
+    const x = cx + labelRadius * Math.cos(angle);
+    const y = cy + labelRadius * Math.sin(angle);
     return { x, y };
   };
 
-  const tempPts = axisOrder.map((id, i) => toPoint(i, temperamentScores[id] ?? 0));
-  const adaptPts = axisOrder.map((id, i) => toPoint(i, adaptationScores[id] ?? 0));
+  const getTextAnchor = (x: number) =>
+    x > cx + 2 ? "start" : x < cx - 2 ? "end" : "middle";
+
+  const tempPts = axisOrder.map((id, i) =>
+    toPoint(i, toRadarInyoScore(temperamentScores[id] ?? 0))
+  );
+  const adaptPts = axisOrder.map((id, i) =>
+    toPoint(i, toRadarInyoScore(adaptationScores[id] ?? 0))
+  );
   const tempPathD = tempPts.map((p, i) => (i === 0 ? `M ${p.x} ${p.y}` : `L ${p.x} ${p.y}`)).join(" ") + " Z";
   const adaptPathD = adaptPts.map((p, i) => (i === 0 ? `M ${p.x} ${p.y}` : `L ${p.x} ${p.y}`)).join(" ") + " Z";
 
-  const padding = 50;
+  const legendHeight = 24;
   const svgW = size + padding * 2;
-  const svgH = size + padding * 2 + 24;
+  const svgH = size + padding * 2 + legendHeight;
 
   return (
-    <div className="flex flex-col items-center">
-      <svg width={svgW} height={svgH} viewBox={`0 0 ${svgW} ${svgH}`}>
+    <div className="flex flex-col items-center overflow-visible">
+      <svg width={svgW} height={svgH} viewBox={`0 0 ${svgW} ${svgH}`} className="overflow-visible">
         <g transform={`translate(${padding}, ${padding})`}>
           {/* 背景グリッド */}
           {[0.25, 0.5, 0.75, 1].map((scale) => {
@@ -88,12 +100,13 @@ export function ResultRadarOverlay({
           {axisOrder.map((id, i) => {
             const { x, y } = toLabel(i);
             const label = axisLabels[id] ?? id;
+            const anchor = getTextAnchor(x);
             return (
               <text
                 key={id}
                 x={x}
                 y={y}
-                textAnchor={x > cx ? "start" : x < cx ? "end" : "middle"}
+                textAnchor={anchor}
                 dominantBaseline="middle"
                 className="fill-black text-xs"
               >

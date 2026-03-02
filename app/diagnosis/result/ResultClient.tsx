@@ -2,12 +2,25 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import type { Question, Layer, AxisResultEntry, DifferenceResultEntry, DiagnosisMeta } from "@/lib/diagnosis/types";
+import type {
+  Question,
+  Layer,
+  AxisResultEntry,
+  DiagnosisMeta,
+  IntrovertTypeDefinition,
+} from "@/lib/diagnosis/types";
 import { loadAnswers } from "@/lib/diagnosis/storage";
 import { computeAxisScoresSync } from "@/lib/diagnosis/scoring-client";
 import { ResultRadar } from "@/components/diagnosis/ResultRadar";
 import { ResultRadarOverlay } from "@/components/diagnosis/ResultRadarOverlay";
 import { AxisTendencyCard } from "@/components/diagnosis/AxisTendencyCard";
+import { InyoScoreDisplay } from "@/components/diagnosis/InyoScoreDisplay";
+import { IntrovertTypeDisplay } from "@/components/diagnosis/IntrovertTypeDisplay";
+import { computeOverallInyoScore } from "@/lib/diagnosis/overall-inyo";
+import {
+  matchIntrovertType,
+  computeDifference,
+} from "@/lib/diagnosis/type-matcher";
 
 /** 気質: #CDCAE5 */
 const TEMPERAMENT_FILL = "rgba(205, 202, 229, 0.6)";
@@ -21,7 +34,7 @@ interface Props {
   questions: Question[];
   layers: Layer[];
   axisResults: AxisResultEntry[];
-  differenceResults: DifferenceResultEntry[];
+  introvertTypes: IntrovertTypeDefinition[];
   axisOrder: string[];
   axisLabels: Record<string, string>;
 }
@@ -31,7 +44,7 @@ export function ResultClient({
   questions,
   layers,
   axisResults,
-  differenceResults,
+  introvertTypes,
   axisOrder,
   axisLabels,
 }: Props) {
@@ -83,15 +96,40 @@ export function ResultClient({
 
   const temperamentScores = axisScoresByLayer.temperament ?? {};
   const adaptationScores = axisScoresByLayer.adaptation ?? {};
+  const overallInyoScore = computeOverallInyoScore(axisScoresByLayer);
+  const differenceScores = computeDifference(temperamentScores, adaptationScores);
+  const matchedType = matchIntrovertType(introvertTypes, {
+    overallInyoScore,
+    temperament: temperamentScores,
+    adaptation: adaptationScores,
+    difference: differenceScores,
+  });
+
+  /** 表示用陰キャ度：タイプの inyoScore を優先、未定義・フォールバック時は計算値（-100〜100） */
+  const displayInyoScore =
+    matchedType.inyoScore !== undefined
+      ? matchedType.inyoScore
+      : overallInyoScore;
+  const isTypeBasedInyo = matchedType.inyoScore !== undefined;
 
   return (
     <div className="flex min-h-screen flex-col bg-white px-4 py-8">
       <main className="mx-auto w-full max-w-3xl">
         <h1 className="text-2xl font-bold text-black">{meta.title} 結果</h1>
 
+        {/* 結果サマリ：陰キャ度 ＋ 陰キャタイプ */}
+        <section className="mt-6 space-y-4 sm:space-y-5">
+          <InyoScoreDisplay
+            score={displayInyoScore}
+            isTypeBased={isTypeBasedInyo}
+          />
+          <IntrovertTypeDisplay type={matchedType} />
+        </section>
+
         {/* 上段：気質と適応の個別チャート（横並び） */}
         <section className="mt-8">
           <h2 className="text-lg font-semibold text-black">レーダーチャート</h2>
+          <p className="mt-1 text-sm text-black/70">外側ほど陰寄り、内側ほど陽寄りです</p>
           <div className="mt-4 grid grid-cols-1 gap-8 md:grid-cols-2">
             <div>
               <h3 className="mb-3 text-base font-medium text-black">気質</h3>
@@ -152,7 +190,7 @@ export function ResultClient({
         {/* 最下段：各軸の傾向（気質・適応を2つずつ） */}
         <section className="mt-12">
           <h2 className="text-lg font-semibold text-black">各軸の傾向</h2>
-          <ul className="mt-4 space-y-6">
+          <ul className="mt-4 space-y-8">
             {axisOrder.map((axisId) => {
               const label = axisLabels[axisId] ?? axisId;
               const tempScore = temperamentScores[axisId] ?? 0;
@@ -165,7 +203,6 @@ export function ResultClient({
                   temperamentScore={tempScore}
                   adaptationScore={adaptScore}
                   axisResults={axisResults}
-                  differenceResults={differenceResults}
                 />
               );
             })}

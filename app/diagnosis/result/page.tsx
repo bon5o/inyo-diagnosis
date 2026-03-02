@@ -4,20 +4,20 @@ import {
   loadAxes,
   loadLayers,
   loadAxisResults,
-  loadDifferenceResults,
+  loadIntrovertTypes,
 } from "@/lib/diagnosis/loader";
 import { getRadarAxisOrder } from "@/lib/diagnosis/result-utils";
 import { ResultClient } from "./ResultClient";
 
 export default async function ResultPage() {
-  const [meta, questions, axes, layers, axisResults, differenceResults] =
+  const [meta, questions, axes, layers, axisResults, introvertTypesData] =
     await Promise.all([
       loadMeta(),
       loadQuestions(),
       loadAxes(),
       loadLayers(),
       loadAxisResults(),
-      loadDifferenceResults(),
+      loadIntrovertTypes(),
     ]);
 
   const axisOrder = getRadarAxisOrder();
@@ -29,7 +29,7 @@ export default async function ResultPage() {
       questions={questions}
       layers={layers}
       axisResults={axisResults}
-      differenceResults={differenceResults}
+      introvertTypes={introvertTypesData.types}
       axisOrder={[...axisOrder]}
       axisLabels={axisLabels}
     />

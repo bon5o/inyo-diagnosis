@@ -1,4 +1,12 @@
-import type { Question, Axis, Layer, DiagnosisMeta, AxisResultEntry, DifferenceResultEntry } from "./types";
+import type {
+  Question,
+  Axis,
+  Layer,
+  DiagnosisMeta,
+  AxisResultEntry,
+  DifferenceResultEntry,
+  IntrovertTypesData,
+} from "./types";
 import { QUESTION_FILE_PATHS } from "./constants";
 import { readFileSync } from "fs";
 import { join } from "path";
@@ -54,4 +62,9 @@ export async function loadAxisResults(): Promise<AxisResultEntry[]> {
 /** 差分結果テキストを読み込み */
 export async function loadDifferenceResults(): Promise<DifferenceResultEntry[]> {
   return loadJsonSync<DifferenceResultEntry[]>("data/diagnosis/results/difference-results.json");
+}
+
+/** 陰キャタイプ定義を読み込み */
+export async function loadIntrovertTypes(): Promise<IntrovertTypesData> {
+  return loadJsonSync<IntrovertTypesData>("data/diagnosis/results/introvert-types.json");
 }
